@@ -13,3 +13,6 @@ Time: 12:30PM --> 1:10PM
 * Samer: Change algorithm to handle multiple parents (this will be added to the _Future Steps_ section in the docs)
 * Shelly & Rob: Decide if we need to have all override records in the table or only significant ones.
 * Shelly & Rob: Decide if we should have output to make a UML also (in addition to the CSV output we already have)
+* Nazim: Specify different home directories for BruteClang to run from, for `jitbuilder` and `testcompiler` starting with use of environment variables
+* Nazim: Modify current BruteClang documentation for BruteClang-3.8
+* Nazim: (future work) Using CMake to generate config files for BruteClang
