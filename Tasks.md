@@ -2,6 +2,6 @@
 - [ ] Find function called minimum number of times
 - [x] Go to class of this function, remove OMR_EXTENSIBLE, and remove all `self` calls
 - [x] Document issue on Github
-- [x] Run OMR on new clang
-- [ ] Try to use `CallGraph` work with new Clang
+- [x] Analyze new OMR with new clang
+- [ ] Try to use `CallGraph` with new Clang
 - [ ] Run OMR on OpenJ9
