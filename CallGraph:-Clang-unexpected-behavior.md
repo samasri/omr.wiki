@@ -1,3 +1,4 @@
+Bug report: https://reviews.llvm.org/D29643
 # Background
 ## How CallGraphs are tracked in Clang
 In order to get the function calls from the plugin, a `CallGraph` object (that extends `RecursiveASTVisitor`) is created and ran over the the declarations. This happens by passing the translation unit declaration to the CallGraph instance we created:
