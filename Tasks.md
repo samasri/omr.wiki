@@ -1,7 +1,7 @@
 - [x] Run OMRCHECKER and make sure it works at least on AMD64
-- [ ] Find function called minimum number of times
 - [x] Go to class of this function, remove OMR_EXTENSIBLE, and remove all `self` calls
 - [x] Document issue on Github
 - [x] Analyze new OMR with new clang
+- [ ] Find function called minimum number of times
 - [ ] Try to use `CallGraph` with new Clang
 - [ ] Run OMR on OpenJ9
