@@ -11,6 +11,8 @@ Time: 12:30PM --> 1:10
 
 * Since recording function calls was not done successfully, Samer searched manually for a function that is only called once in its class and suggested virtualizing it. However, it was pointed out that we will need to virtualize all functions in one class and hence we cannot consider only one function that is called the least; but we need to consider a class whose functions calls in total are the least. For now, in order to try virtualizing something, Samer will look into classes with least amount of functions in the whole hierarchy and suggest virtualizing those.
 
+* Since this is a first attempt of virtualizing hierarchies, we will not be virtualizing hierarchies that are used a lot. Xiaoli gave example hierarchies (out of the top of her head) that should not be virtualized due to them being a core part of OMR: `Codegen`, `Symbol`, and `Node`
+
 # Steps to successfully virtualize a function
 1. Find `OMR_EXTENSIBLE` class with whose functions has the least amount of function calls
 2. Virtualize all functions in picked class (add `virtual` and remove `self`)
