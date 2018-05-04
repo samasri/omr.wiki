@@ -2,7 +2,7 @@
 - [x] Go to class of this function, remove OMR_EXTENSIBLE, and remove all `self` calls
 - [x] Document issue on Github
 - [x] Analyze new OMR with new clang
-- [x] Create issue on Github with that objective
+- [x] Create issue on Github for current task (finding a function to vitualize)
 - [x] Send candidate classes to Xiaoli
 - [ ] Add virtual to functions in picked class
 - [ ] Remove all selfs from from picked class
