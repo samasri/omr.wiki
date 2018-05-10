@@ -1,4 +1,4 @@
-Attendees: Samer, Sarah, Xiaoli, Robert, Nazim
+Attendees: Samer, Daryl, Xiaoli, Nazim
 
 Date: Tuesday May 09, 2018
 
@@ -17,9 +17,9 @@ Our plan is to change the polymorphism in OMR from static polymorphism to a hybr
 
 # Adding a function to the API
 With this change, adding functions to the API would become a deliberate decision. If a language developer wants to override a non-virtual function in OMR, the developer can do one of the following actions:
-    * Change function to `virtual` in OMR, submit a PR to the OMR Github repository to make it an official part of the API.
-    * Change function to `virtual` and not submit a PR to the OMR repo. In that case, every time the OMR repo is updated, the developer would have to remake their changes.
-    * Use static polymorphism to extend that specific function, and use `self()` where necessary.
+* Change function to `virtual` in OMR, submit a PR to the OMR Github repository to make it an official part of the API.
+* Change function to `virtual` and not submit a PR to the OMR repo. In that case, every time the OMR repo is updated, the developer would have to remake their changes.
+* Use static polymorphism to extend that specific function, and use `self()` where necessary.
 
 # Evaluation of Proposition
 ## Advantages
@@ -29,5 +29,5 @@ With this change, adding functions to the API would become a deliberate decision
 ## Disadvantages
 * Some functions are already using `virtual`. Hence, not only API functions will be using the `virtual` keyword. Therefore, this is not the ideal way to describe the API.
 * If developers are expected not to use `self()` and hence are not educated and warned about its functionality (which is the convenience of virtualizing API functions), developers might mistakenly use functions from the `OMR` namespace and hence the library will behave differently.
-# Controversial
-The use case described above (adding a functionality to the API) is a pro and con of our proposition. It is good because this means adding a function to our API is now a deliberate decision. However, it is bad because if we do not accept that PR for any reason (for example if a user developer wants to virtualize a function that is used enough times that virtualizing it might effect the performance), user developers will have to keep applying their changes with every update; which might drive them away from using OMR.
+## Controversial
+The use case described above ([adding a functionality to the API](https://github.com/samasri/omr/wiki/Meeting-Minutes-(09.05.2018)#adding-a-function-to-the-api)) is a pro and con of our proposition. It is good because this means adding a function to our API is now a deliberate decision. However, it is bad because if we do not accept that PR for any reason (for example if a user developer wants to virtualize a function that is used enough times that virtualizing it might effect the performance), user developers will have to keep applying their changes with every update; which might drive them away from using OMR.
