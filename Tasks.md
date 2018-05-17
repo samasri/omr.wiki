@@ -6,11 +6,11 @@
 - [ ] Remove all selfs from from picked class
 - [ ] Try to use `CallGraph` with new Clang
 - [ ] Find function called minimum number of times
-- [ ] Run OMR on OpenJ9
 
 # To get results
 - [ ] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
 - [ ] Virtualize `ELFRelocationResolver`
 - [ ] Test if OMR will not break (`make useCall` and `make useIncrement`)
-- [ ] Virtualize `CodeGenerator`
+- [ ] Run OMR on OpenJ9
+- [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
 - [ ] Submit a PR to _github.com/eclipse/omr_
