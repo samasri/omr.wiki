@@ -1,6 +1,4 @@
 - [x] Run OMRCHECKER and make sure it works at least on AMD64
-- [x] Go to class of this function, remove OMR_EXTENSIBLE, and remove all `self` calls
-- [x] Document issue on Github
 - [x] Analyze new OMR with new clang
 - [x] Create issue on Github for current task (finding a function to vitualize)
 - [x] Send candidate classes to Xiaoli
