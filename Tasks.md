@@ -9,3 +9,9 @@
 - [ ] Try to use `CallGraph` with new Clang
 - [ ] Find function called minimum number of times
 - [ ] Run OMR on OpenJ9
+
+# To get results
+- [ ] Virtualize `ELFRelocationResolver`
+- [ ] Test if OMR will not break (`make useCall` and `make useIncrement`)
+- [ ] Virtualize `CodeGenerator`
+- [ ] Submit a PR to _github.com/eclipse/omr_
