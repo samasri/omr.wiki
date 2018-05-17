@@ -11,6 +11,7 @@
 - [ ] Run OMR on OpenJ9
 
 # To get results
+- [ ] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
 - [ ] Virtualize `ELFRelocationResolver`
 - [ ] Test if OMR will not break (`make useCall` and `make useIncrement`)
 - [ ] Virtualize `CodeGenerator`
