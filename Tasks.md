@@ -2,12 +2,11 @@
 - [x] Analyze new OMR with new clang
 - [x] Create issue on Github for current task (finding a function to vitualize)
 - [x] Send candidate classes to Xiaoli
-- [ ] Add virtual to functions in picked class
-- [ ] Remove all selfs from from picked class
-- [ ] Try to use `CallGraph` with new Clang
+- [ ] Use new clang to analyze the new OMRStatistics code successfully. (issue #40)
+- [ ] Use `CallGraph` with new Clang (issue #46)
 - [ ] Find function called minimum number of times
 
-# To get results
+# To make an impact on the OMR project
 - [ ] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
 - [ ] Virtualize `ELFRelocationResolver`
 - [ ] Test if OMR will not break (`make useCall` and `make useIncrement`)
