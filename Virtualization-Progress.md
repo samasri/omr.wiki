@@ -12,3 +12,4 @@
 2. Added virtual in the overridden function in OMR:
     - [OMR::ELFRelocationResolver::resolveRelocationType(const TR::StaticRelocation)](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRELFRelocationResolver.hpp#L56)
 3. No `self()` calls found
+4. Testing: I added a print statement to make sure that the class still works after virtualization and it did. The print statement (`printf("PASSING HERE\n\n");`) was added in [OMR::ELFRelocationResolver::resolveRelocationType (before calling TR_ALLOC)](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRELFRelocationResolver.cpp#L30)
