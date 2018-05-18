@@ -5,7 +5,7 @@
 4. Rebuild OMR: run `make omr` in the main omr directory
 
 # ELFRelocationResolver
-1. Removing `OMR_EXTENSIBLE` from:
+1. Removed `OMR_EXTENSIBLE` from:
     - [TR::ELFRelocationResolver](https://github.com/eclipse/omr/blob/master/compiler/codegen/ELFRelocationResolver.hpp#L36)
     - [OMR::X86::AMD64::ELFRelocationResolver](https://github.com/eclipse/omr/blob/master/compiler/x/amd64/codegen/OMRELFRelocationResolver.hpp#L46)
     - [OMR::ELFRelocationResolver](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRELFRelocationResolver.hpp#L47)
