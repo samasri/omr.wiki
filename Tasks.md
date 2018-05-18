@@ -7,9 +7,9 @@
 - [ ] Find function called minimum number of times
 
 # To make an impact on the OMR project
-- [ ] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
-- [ ] Virtualize `ELFRelocationResolver`
-- [ ] Test if OMR will not break (`make useCall` and `make useIncrement`)
+- [x] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
+- [x] Virtualize `ELFRelocationResolver`
+- [x] Test if OMR will not break (`make useCall` and `make useIncrement`)
 - [ ] Run OMR on OpenJ9
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
     - [ ] Remove `self()` from all calls of such functions
