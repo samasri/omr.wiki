@@ -2,8 +2,8 @@
 - [x] Analyze new OMR with new clang
 - [x] Create issue on Github for current task (finding a function to vitualize)
 - [x] Send candidate classes to Xiaoli
-- [ ] Use new clang to analyze the new OMRStatistics code successfully. (issue #40)
-- [ ] Use `CallGraph` with new Clang (issue #46)
+- [ ] Use new clang to analyze the new OMRStatistics code successfully. ([issue #40](https://github.com/samasri/omr/issues/40))
+- [ ] Use `CallGraph` with new Clang ([issue #48](https://github.com/samasri/omr/issues/48))
 - [ ] Run OMR on OpenJ9
 - [ ] Find function called minimum number of times
 
