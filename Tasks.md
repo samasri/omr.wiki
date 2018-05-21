@@ -11,6 +11,7 @@
 - [x] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
 - [x] Virtualize `ELFRelocationResolver`
 - [x] Test if OMR will not break (`make useCall` and `make useIncrement`)
+- [ ] Create PR to my repository with the changes
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
     - [ ] Remove `self()` from all calls of such functions
     - [ ] Add virtual to declarations of such functions
