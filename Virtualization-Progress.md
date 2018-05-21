@@ -1,6 +1,6 @@
 # General Process
 1. Go to header classes and inline comment `OMR_EXTENSIBLE`
-2. Add `virtual` to the right functions
+2. Add `virtual OMR_EXTENSIBLE` to the right functions
 3. Remove any `self()` calls
 4. Rebuild OMR: run `make omr` in the main omr directory
 
