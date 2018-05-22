@@ -11,7 +11,7 @@ At the moment, existing OMR functionality is specialized through extending class
 
 Our proposition is to alter the implementation used from purely static polymorphism to hybrid polymorphism:
 * Static polymorphism for functions that are intended to be used only in OMR classes.
-* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR namespace (that is: client project namespace, or language namespace). We also propose to add an `OMR_EXTENSIBLE` tag to highlight API functions.
+* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR namespace (that is: client project namespace, or language namespace). We also propose to add an `OMR_EXTENSION` tag to highlight API functions.
 
 ## Advantages of the proposed solution
 
