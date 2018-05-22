@@ -2,10 +2,10 @@
 
 ## Issues with Current Static Polymorphism Implementation
 
-At the moment, existing OMR functionality is specialized through extending classes in sub-namespaces and overriding functions via static polymorphism. Although this implementation works, it has some consequences:
+At the moment, existing Eclipse OMR functionality is specialized through extending classes in sub-namespaces and overriding functions via static polymorphism. Although this implementation works, it has some undesirable consequences:
 
-* To ensure that the function from the most derived class is always used, the `self()` function was introduced. However, for client developers (typically language developers) that are new to OMR, the use of `self()` is not intuitive and hence it affects how approachable the code is.
-* When providing client developers with the OMR code, it is not clear which functions are expected, recommended, or even necessary to be overridden in order to connect their project to the library.
+* To ensure that the function from the most derived class is always used, the `self()` function was introduced and required for functional correctness. However, for OMR downstream project consumers (typically language developers) that are new to OMR, the use of `self()` is not obvious, and affects OMR's consumability.
+* For language developers using the OMR code, it is not clear to them which functions are expected, recommended, or even necessary to override in order to connect their project to OMR.
 
 ## Proposition
 
