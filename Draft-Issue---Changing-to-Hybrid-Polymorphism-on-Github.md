@@ -11,7 +11,7 @@ At the moment, existing OMR functionality is specialized through extending class
 
 Our proposition is to alter the implementation used from purely static polymorphism to hybrid polymorphism:
 * Static polymorphism for functions that are intended to be used only in OMR classes.
-* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already virtual, we also propose creating an `OMR_EXTENSION` macro that is defined to `virtual`. For example, we would use `OMR_EXTENSION void extensibleFunction();` to highlight API functions.
+* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already virtual, we also propose creating an `OMR_EXTENSION` macro that is defined to `virtual` on most platforms or possibly to `virtual __attribute__((annotate("OMR_Extension")))` to allow clang plugins to identify API functions. For example, we would use `OMR_EXTENSION void extensibleFunction();` to highlight API functions.
 
 ## Advantages of the proposed solution
 
