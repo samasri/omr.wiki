@@ -20,14 +20,18 @@ A hybrid solution of static and dynamic polymorphism gives us the following adva
 * Having a better mechanism to describe the OMR API and extension points (using a new annotation: `OMR_EXTENSION`). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSION` functions.
 * Making the code more approachable by removing the necessity to use `self()` by client developers.
 * Having pure virtual functions ensure that client developers implement necessary functions.
+* Documenting all API functions in OMR, which has not been done so far.
 
 ## Foreseen issues
 
 * One trade-off of dynamic polymorphism is the performance overhead. In order to mitigate that, we will be doing the following:
     * Check for performance degradation dynamically by running the benchmarks and comparing the run-time before and after the change. Additionally, more run-time profiling can be done down the line.
-    * Provide statistics about the number of times each method we virtualize is statically called; and hence will not be virtualizing functions if they are called multiple times.
+    * Provide statistics about the number of times each method we virtualize is statically called.
 
-**[Samer: an argument here might be: "what if one function that is supposed to be part of the API is called frequently? You will not be able to virtualize that and hence the API will not be all be virtualized and now developers still need to learn about `self()`". I think that is a trade-off we have because there has been no documentation in OMR about the API functions. So we cannot obtain a list of functions that are supposed to be the API and make sure that all these functions are not called frequently before. Hence, we have to start the process and evaluate the functions one class at a time.]**
+* Having functions that are supposed to be part of the API but are called frequently enough to impact performance. Although we can still tag them with `OMR_EXTENSION`, we might not virtualize them which means developers still have to learn about `self()`.
+    * Since we do not have a list of all the API functions documented, we cannot guarantee that all the functions are supposed to be part of the API are not called frequently enough to impact performance, however this is the hypothesis.
+
+**[Samer: Matthew's suggestion was that even if the functions are called frequently enough, this should not hinder us from virtualizing. Should we include that in the proposal as we will virtualize even in cases of performance degradation?]**
 
 # Example
 Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a PR to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
