@@ -1,3 +1,4 @@
+# OMRStatistics
 - [x] Run OMRCHECKER and make sure it works at least on AMD64
 - [x] Analyze new OMR with new clang
 - [x] Create issue on Github for current task (finding a function to vitualize)
@@ -7,7 +8,6 @@
     - [x] Sync _samasri/omr_ fork with _eclipse/omr_ to get updated source code
     - [ ] Change makefile to use `clang++-5.0` instead of clang
 - [ ] Use `CallGraph` with new Clang ([issue #48](https://github.com/samasri/omr/issues/48))
-- [ ] Run OMR on OpenJ9
 - [ ] Find function called minimum number of times
 
 # To make an impact on the OMR project
@@ -16,9 +16,15 @@
 - [x] Test if OMR will not break (`make useCall` and `make useIncrement`)
 - [x] Create PR to my repository with the changes
 - [x] Check with Matthew what is his suggestion about `OMR_EXTENSION`
-- [x] Create PR to my repository with the Matthew's suggestion
-- [x] Add examples to 
+- [x] Edit PR to my repository with the Matthew's suggestion
+- [ ] Run OMR on OpenJ9 (due date: 24.05.2018)
+- [ ] Update the database with new results about function overrides
+- [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
     - [ ] Remove `self()` from all calls of such functions
     - [ ] Add virtual to declarations of such functions
 - [ ] Submit a PR to _github.com/eclipse/omr_
+
+# Logistics
+- [x] Add examples to the issue draft
+- [ ] Create agenda for new meeting (with visualization)
