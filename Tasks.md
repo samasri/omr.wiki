@@ -17,9 +17,10 @@
 - [x] Check with Matthew what is his suggestion about `OMR_EXTENSION`
 - [x] Edit PR to my repository with the Matthew's suggestion
 - [ ] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))(due date: 24.05.2018)
-    - [x] Use [the instructions](https://github.com/eclipse/openj9/blob/master/buildenv/Build_Instructions_V9.md) to build OpenJ9 in Docker. 
-        * PS: If make failed: execute `git checkout f66506e7a528340d176260c3af47c63cf66979ec` inside _openj9-openjdk-jdk9/openj9_ and try again
-    - [ ] Use [Nazim's instructions](https://github.com/ualberta-smr/nazim/wiki/Week-28:-27th-November-to-1st-December-2017#steps-to-successfully-run-the-linter-for-openj9) of running BruteClang on OpenJ9 to get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
+    - [x] Build OpenJ9 in Docker. 
+    - [ ] Get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
+    - [ ] Run _OMRStatistics_ on that list of files
+    - [ ] Get results and update the database
     - [ ] Automate the process of getting this source file list by editing the _OMRStatistics_ build system to automatically get the source file list from the OpenJ9 build system
 - [ ] Update the database with new results about function overrides
 - [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
