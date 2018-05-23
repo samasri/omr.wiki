@@ -1,4 +1,5 @@
 # General Process
+0. Define `OMR_EXTENSION` in [Annotations.hpp](https://github.com/eclipse/omr/blob/master/compiler/infra/Annotations.hpp)
 1. Go to header classes and inline comment `OMR_EXTENSIBLE`
 2. Add `virtual OMR_EXTENSION` to the right functions
 3. Remove any `self()` calls
