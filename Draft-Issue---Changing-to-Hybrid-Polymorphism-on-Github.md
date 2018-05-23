@@ -34,7 +34,7 @@ A hybrid solution of static and dynamic polymorphism gives us the following adva
 **[Samer: Matthew's suggestion was that even if the functions are called frequently enough, this should not hinder us from virtualizing. Should we include that in the proposal as we will virtualize even in cases of performance degradation?]**
 
 # Example
-Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a PR to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
+Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a [PR](https://github.com/samasri/omr/pull/50) to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
 
 Example 2 (theoretical): Consider 2 functions in `OMR::CodeGenerator`: `lowerTreesPreTreeTopVisit(TR::TreeTop *,vcount_t)` and `trStackMemory()`. The former is overridden in OpenJ9 and is part of the API we would like to highlight for client developers whereas the latter is not. Hence, the virtualization steps in that case would be the following:
 
