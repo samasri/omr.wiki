@@ -27,4 +27,5 @@
 
 # Logistics
 - [x] Add examples to the issue draft
+- [ ] Change Foreseen Issues to make it presentable in the issue draft
 - [ ] Create agenda for new meeting (with visualization)
