@@ -17,7 +17,7 @@ Our proposition is to alter the implementation used from purely static polymorph
 
 A hybrid solution of static and dynamic polymorphism gives us the following advantages:
 
-* Having a better mechanism to describe the OMR API and extension points (using the `OMR_EXTENSIBLE` tag). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSIBLE` functions.
+* Having a better mechanism to describe the OMR API and extension points (using a new annotation: `OMR_EXTENSION`). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSION` functions.
 * Making the code more approachable by removing the necessity to use `self()` by client developers.
 * Having pure virtual functions ensure that client developers implement necessary functions.
 
@@ -28,3 +28,13 @@ A hybrid solution of static and dynamic polymorphism gives us the following adva
     * Provide statistics about the number of times each method we virtualize is statically called; and hence will not be virtualizing functions if they are called multiple times.
 
 **[Samer: an argument here might be: "what if one function that is supposed to be part of the API is called frequently? You will not be able to virtualize that and hence the API will not be all be virtualized and now developers still need to learn about `self()`". I think that is a trade-off we have because there has been no documentation in OMR about the API functions. So we cannot obtain a list of functions that are supposed to be the API and make sure that all these functions are not called frequently before. Hence, we have to start the process and evaluate the functions one class at a time.]**
+
+# Example
+Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a PR to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
+
+Example 2 (theoretical): Consider 2 functions in `OMR::CodeGenerator`: `lowerTreesPreTreeTopVisit(TR::TreeTop *,vcount_t)` and `trStackMemory()`. The former is overridden in OpenJ9 and is part of the API we would like to highlight for client developers whereas the latter is not. Hence, the virtualization steps in that case would be the following:
+
+0. [This happens only once] Define `OMR_EXTENSION` in (Annotations.hpp)[https://github.com/eclipse/omr/blob/master/compiler/infra/Annotations.hpp#L76]
+1. Comment `OMR_EXTENSIBLE` in [`OMR::CodeGenerator`](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRCodeGenerator.hpp#L242), [`OMR::X86::CodeGenerator`](https://github.com/eclipse/omr/blob/master/compiler/x/codegen/OMRCodeGenerator.hpp#L272), [`OMR::X86::AMD64::CodeGenerator`](https://github.com/eclipse/omr/blob/master/compiler/x/amd64/codegen/OMRCodeGenerator.hpp#L53), [`J9::CodeGenerator`](https://github.com/eclipse/openj9/blob/master/runtime/compiler/trj9/codegen/J9CodeGenerator.hpp#L60), and [`TR::CodeGenerator`](https://github.com/eclipse/openj9/blob/master/runtime/compiler/trj9/codegen/CodeGenerator.hpp#L30)
+2. Add `virtual OMR_EXTENSION` in the [definition of `OMR::CodeGenerator::lowerTreesPreTreeTopVisit(TR::TreeTop *,vcount_t)`](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRCodeGenerator.hpp#L292) (but not in [`OMR::CodeGenerator::trStackMemory()`](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRCodeGenerator.hpp#L273) since it is not part of the API)
+3. Remove all `self()` calls of the virtualized function(`lowerTreesPreTreeTopVisit`). In OMR and OpenJ9, `lowerTreesPreTreeTopVisit` is only called once, [here](https://github.com/eclipse/omr/blob/master/compiler/codegen/OMRCodeGenerator.cpp#L370).
