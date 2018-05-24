@@ -17,7 +17,7 @@ Our proposition is to alter the implementation used from purely static polymorph
 
 A hybrid solution of static and dynamic polymorphism gives us the following advantages:
 
-* Having a better mechanism to describe the OMR API and extension points (using a new annotation: `OMR_EXTENSION`). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSION` functions.
+* Having a better mechanism to describe the OMR API and extension points (using `OMR_EXTENSION`). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSION` functions.
 * Making the code more approachable by removing the necessity to use `self()` by client developers.
 * Having pure virtual functions ensure that client developers implement necessary functions.
 * Documenting all API functions in OMR, which has not been done so far.
