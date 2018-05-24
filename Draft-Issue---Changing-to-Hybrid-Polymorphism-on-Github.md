@@ -11,7 +11,7 @@ At the moment, existing Eclipse OMR functionality is specialized through extendi
 
 Our proposition is to alter the implementation used from purely static polymorphism to hybrid polymorphism:
 * Static polymorphism for functions that are intended to be used only within the OMR project namespace.
-* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR project namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already using `virtual`, we also propose creating an `OMR_EXTENSION` macro to allow clang plugins to identify API functions. For example, we would use `virtual OMR_EXTENSION void extensibleFunction();` to highlight API functions.
+* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR project namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already using `virtual`, we also propose creating a macro, `OMR_EXTENSION`, allowing clang plugins to identify API functions. For example, we would use `virtual OMR_EXTENSION void extensibleFunction();` to highlight API functions.
 
 ## Advantages of the proposed solution
 
