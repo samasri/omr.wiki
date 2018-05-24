@@ -19,6 +19,7 @@
 - [ ] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))(due date: 24.05.2018)
     - [x] Build OpenJ9 in Docker. 
     - [x] Get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
+    - [ ] Configure the tool with the right includes
     - [ ] Run _OMRStatistics_ on that list of files
     - [ ] Get results and update the database
     - [ ] Automate the process of getting this source file list by editing the _OMRStatistics_ build system to automatically get the source file list from the OpenJ9 build system
