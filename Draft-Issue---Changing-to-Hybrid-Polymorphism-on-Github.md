@@ -10,8 +10,8 @@ At the moment, existing Eclipse OMR functionality is specialized through extendi
 ## Proposition
 
 Our proposition is to alter the implementation used from purely static polymorphism to hybrid polymorphism:
-* Static polymorphism for functions that are intended to be used only in OMR classes.
-* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already virtual, we also propose creating an `OMR_EXTENSION` macro that is defined to `virtual` on most platforms or possibly to `virtual __attribute__((annotate("OMR_Extension")))` to allow clang plugins to identify API functions. For example, we would use `OMR_EXTENSION void extensibleFunction();` to highlight API functions.
+* Static polymorphism for functions that are intended to be used only within the OMR project namespace.
+* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR project namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already virtual, we also propose creating an `OMR_EXTENSION` macro to allow clang plugins to identify API functions. For example, we would use `virtual OMR_EXTENSION void extensibleFunction();` to highlight API functions.
 
 ## Advantages of the proposed solution
 
@@ -24,14 +24,9 @@ A hybrid solution of static and dynamic polymorphism gives us the following adva
 
 ## Foreseen issues
 
-* One trade-off of dynamic polymorphism is the performance overhead. In order to mitigate that, we will be doing the following:
-    * Check for performance degradation dynamically by running the benchmarks and comparing the run-time before and after the change. Additionally, more run-time profiling can be done down the line.
-    * Provide statistics about the number of times each method we virtualize is statically called.
+* One trade-off of dynamic polymorphism is the performance overhead. In order to mitigate that, we will checking for performance degradation dynamically by running the benchmarks and comparing the run-time before and after the change. Additionally, more run-time profiling can be done down the line.
 
-* Having functions that are supposed to be part of the API but are called frequently enough to impact performance. Although we can still tag them with `OMR_EXTENSION`, we might not virtualize them which means developers still have to learn about `self()`.
-    * Since we do not have a list of all the API functions documented, we cannot guarantee that all the functions are supposed to be part of the API are not called frequently enough to impact performance, however this is the hypothesis.
-
-**[Samer: Matthew's suggestion was that even if the functions are called frequently enough, this should not hinder us from virtualizing. Should we include that in the proposal as we will virtualize even in cases of performance degradation?]**
+* Having functions that are supposed to be part of the API but are called frequently enough to impact performance. The current hypothesis is that there are no such functions. We believe that this is an important experiment to find such functions.
 
 # Example
 Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a [PR](https://github.com/samasri/omr/pull/50) to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
