@@ -4,14 +4,15 @@
 
 At the moment, existing Eclipse OMR functionality is specialized through extending classes in sub-namespaces and overriding functions via static polymorphism. Although this implementation works, it has some undesirable consequences:
 
-* To ensure that the function from the most derived class is always used, the `self()` function was introduced and required for functional correctness. However, for OMR downstream project consumers (typically language developers) that are new to OMR, the use of `self()` is not obvious, and affects OMR's consumability.
+* To ensure that the function from the most derived class is always used, the `self()` function was introduced and required for functional correctness. However, for OMR downstream project consumers (typically language developers) who are new to OMR, the use of `self()` is not obvious, and affects OMR's consumability.
 * For language developers using the OMR code, it is not clear to them which functions are expected, recommended, or even necessary to override in order to connect their project to OMR.
 
 ## Proposition
 
 Our proposition is to alter the implementation used from purely static polymorphism to hybrid polymorphism:
 * Static polymorphism for functions that are intended to be used only within the OMR project namespace.
-* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR project namespace (that is: client project namespace, or language namespace). To differentiate API functions (those that should be overridden) from existing functions that are already using `virtual`, we also propose creating a macro, `OMR_EXTENSION`, allowing clang plugins to identify API functions. For example, we would use `virtual OMR_EXTENSION void extensibleFunction();` to highlight API functions.
+* Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR project namespace (that is: client project namespace, or language namespace). 
+* We propose adding the macro `OMR_EXTENSION` to the virtualized API functions: `virtual OMR_EXTENSION void extensibleFunction();`. Right now, this macro would be defined to nothing and thus has no use. However, this gives the flexibility for OMR and language developers to change the definition of this macro to things like (1) `__attribute__((annotate("OMR_Extensible")))`, which can then be used by static analysis to do special processing/analysis of these API functions or (2) `final` to prevent further downstream extensions of the function.
 
 ## Advantages of the proposed solution
 
