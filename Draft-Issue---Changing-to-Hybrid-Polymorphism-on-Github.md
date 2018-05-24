@@ -18,16 +18,14 @@ Our proposition is to alter the implementation used from purely static polymorph
 
 A hybrid solution of static and dynamic polymorphism gives us the following advantages:
 
-* Having a better mechanism to describe the OMR API and extension points (using `OMR_EXTENSION`). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSION` functions.
+* Having a better mechanism to describe the OMR API and extension points (using `virtual` and `OMR_EXTENSION`). In other words, client developers can easily spot functions that are recommended or necessary to override by searching for `OMR_EXTENSION` functions.
 * Making the code more approachable by removing the necessity to use `self()` by client developers.
 * Having pure virtual functions ensure that client developers implement necessary functions.
 * Documenting all API functions in OMR, which has not been done so far.
 
-## Foreseen issues
+## Running Benchmarks
 
-* One trade-off of dynamic polymorphism is the performance overhead. In order to mitigate that, we will checking for performance degradation dynamically by running the benchmarks and comparing the run-time before and after the change. Additionally, more run-time profiling can be done down the line.
-
-* Having functions that are supposed to be part of the API but are called frequently enough to impact performance. The current hypothesis is that there are no such functions. We believe that this is an important experiment to find such functions.
+* We propose checking for potential performance degradation by running the benchmarks and comparing the run-time before and after the change. Additionally, more run-time profiling can be done down the line.
 
 # Example
 Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a [PR](https://github.com/samasri/omr/pull/50) to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
