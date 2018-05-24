@@ -20,9 +20,7 @@
     - [x] Build OpenJ9 in Docker. 
     - [x] Get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
     - [ ] Configure the tool with the right includes
-    - [ ] Run _OMRStatistics_ on that list of files
-    - [ ] Get results and update the database
-    - [ ] Automate the process of getting this source file list by editing the _OMRStatistics_ build system to automatically get the source file list from the OpenJ9 build system
+    - [ ] Run _OMRStatistics_ on that list of filesautomatically get the source file list from the OpenJ9 build system
 - [ ] Update the database with new results about function overrides
 - [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
