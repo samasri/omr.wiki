@@ -12,7 +12,7 @@ At the moment, existing Eclipse OMR functionality is specialized through extendi
 Our proposition is to alter the implementation used from purely static polymorphism to hybrid polymorphism:
 * Static polymorphism for functions that are intended to be used only within the OMR project namespace.
 * Dynamic polymorphism for functions that are intended to be used and extended by client developers in classes outside the OMR project namespace (that is: client project namespace, or language namespace). 
-* We propose adding the macro `OMR_EXTENSION` to the virtualized API functions: `virtual OMR_EXTENSION void extensibleFunction();`. Right now, this macro would be defined to nothing and thus has no use. However, this gives the flexibility for OMR and language developers to change the definition of this macro to things like (1) `__attribute__((annotate("OMR_Extensible")))`, which can then be used by static analysis to do special processing/analysis of these API functions or (2) `final` to prevent further downstream extensions of the function.
+* We also propose adding the macro `OMR_EXTENSION` to the virtualized API functions: `virtual OMR_EXTENSION void extensibleFunction();`. Right now, this macro would be defined to nothing and thus has no use. However, this gives the flexibility for OMR and language developers to change the definition of this macro to things like (1) `__attribute__((annotate("OMR_Extensible")))`, which can then be used by static analysis to do special processing/analysis of these API functions or (2) `final` to prevent further downstream extensions of the function.
 
 ## Advantages of the proposed solution
 
