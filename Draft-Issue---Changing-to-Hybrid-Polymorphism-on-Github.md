@@ -28,7 +28,7 @@ A hybrid solution of static and dynamic polymorphism gives us the following adva
 * We propose checking for potential performance degradation by running the benchmarks and comparing the run-time before and after the change. Additionally, more run-time profiling can be done down the line.
 
 # Example
-Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a [PR](https://github.com/samasri/omr/pull/50) to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
+Example 1 (practical): I forked Eclipse OMR [here](https://github.com/samasri/omr/) and created a [PR](https://github.com/eclipse/omr/pull/2582) to virtualize a small class `ELFRelocationResolver` in order to show how the process of virtualization would happen.
 
 Example 2 (theoretical - real PR to be submitted soon): Consider 2 functions in `OMR::CodeGenerator`: `lowerTreesPreTreeTopVisit(TR::TreeTop *,vcount_t)` and `trStackMemory()`. The former is overridden in OpenJ9 and is part of the API we would like to highlight for client developers whereas the latter is not. Hence, the virtualization steps in that case would be the following:
 
