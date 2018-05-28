@@ -20,8 +20,11 @@
 - [ ] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))(due date: 24.05.2018)
     - [x] Build OpenJ9 in Docker. 
     - [x] Get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
-    - [ ] Configure the tool with the right includes
-    - [ ] Run _OMRStatistics_ on that list of filesautomatically get the source file list from the OpenJ9 build system
+    - [x] Configure the tool with the right includes
+    - [x] Run _OMRStatistics_ on all archs
+    - [ ] Document errors in cross compilation
+    - [ ] Fix errors
+    - [ ] Run _OMRStatistics_ successfully on all archs
 - [ ] Update the database with new results about function overrides
 - [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
