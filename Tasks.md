@@ -7,6 +7,7 @@
     - [x] Install a newer version of clang on server (via Moein's help)
     - [x] Sync _samasri/omr_ fork with _eclipse/omr_ to get updated source code
     - [x] Change makefile to use `clang++-5.0` instead of clang
+- [ ] Fix errors when running OMRStatistics on OpenJ9 ([error list](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/Errors%20Compiling%20OpenJ9%20with%20Clang/Error%20Summary.md))
 - [ ] Use `CallGraph` with new Clang ([issue #48](https://github.com/samasri/omr/issues/48))
 
 # To make an impact on the OMR project
@@ -23,12 +24,8 @@
     - [x] Configure the tool with the right includes
     - [x] Run _OMRStatistics_ on all archs
     - [x] Document errors in cross compilation
-    - [ ] Fix errors
-        - [X] Ask for permission to enter openj9 slack channel
-        - [ ] Contact [Adam Brousseau](https://github.com/AdamBrousseau) for help
-        - [ ] Contact Robert for help
-        - [ ] Fix issues
-    - [ ] Run _OMRStatistics_ successfully on all archs
+    - [x] Fix error to successfully compile all CodeGenerator source files
+    - [x] Run _OMRStatistics_ successfully on CodeGenerator source code (in all archs)
 - [ ] Update the database with new results about function overrides
 - [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
