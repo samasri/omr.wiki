@@ -18,7 +18,7 @@
 - [x] Check with Matthew what is his suggestion about `OMR_EXTENSION`
 - [x] Edit PR to my repository with the Matthew's suggestion
 - [x] Create PR to _eclipse/omr_ Github repo.
-- [ ] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))(due date: 24.05.2018)
+- [x] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))
     - [x] Build OpenJ9 in Docker. 
     - [x] Get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
     - [x] Configure the tool with the right includes
