@@ -24,6 +24,10 @@
     - [x] Run _OMRStatistics_ on all archs
     - [x] Document errors in cross compilation
     - [ ] Fix errors
+        - [X] Ask for permission to enter openj9 slack channel
+        - [ ] Contact [Adam Brousseau](https://github.com/AdamBrousseau) for help
+        - [ ] Contact Robert for help
+        - [ ] Fix issues
     - [ ] Run _OMRStatistics_ successfully on all archs
 - [ ] Update the database with new results about function overrides
 - [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
