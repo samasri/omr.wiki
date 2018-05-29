@@ -22,7 +22,7 @@
     - [x] Get the OpenJ9 source file list that is supposed to be processed by _OMRStatistics_
     - [x] Configure the tool with the right includes
     - [x] Run _OMRStatistics_ on all archs
-    - [ ] Document errors in cross compilation
+    - [x] Document errors in cross compilation
     - [ ] Fix errors
     - [ ] Run _OMRStatistics_ successfully on all archs
 - [ ] Update the database with new results about function overrides
