@@ -25,8 +25,8 @@
     - [x] Try running _OMRStatistics_ on all archs and document errors in cross compilation
     - [x] Fix errors to successfully compile all CodeGenerator source files
     - [x] Run _OMRStatistics_ successfully on CodeGenerator source code (in all archs)
-- [ ] Update the database with new results about function overrides
-- [ ] Make a list of all overriden functions in `CodeGenerator` (in OMR and OpenJ9) for Xiaoli to pick API functions
+- [x] Update the database with new results about function overrides ([issue #51](https://github.com/samasri/omr/issues/51))
+- [ ] Make a list of all overriden functions in `CodeGenerator`
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
     - [ ] Remove `self()` from all calls of such functions
     - [ ] Add virtual to declarations of such functions
