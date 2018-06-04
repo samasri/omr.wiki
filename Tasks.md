@@ -20,7 +20,7 @@
 - [x] Create PR to _eclipse/omr_ Github repo.
 - [x] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))
 - [x] Update the database with new results about function overrides ([issue #51](https://github.com/samasri/omr/issues/51))
-- [ ] Make a list of all overriden functions in `CodeGenerator`
+- [x] Make a list of all overriden functions in `CodeGenerator`
 - [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
     - [ ] Remove `self()` from all calls of such functions
     - [ ] Add virtual to declarations of such functions
