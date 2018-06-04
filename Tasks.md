@@ -21,9 +21,8 @@
 - [x] Run OMR on OpenJ9 ([issue #39](https://github.com/samasri/omr/issues/39))
 - [x] Update the database with new results about function overrides ([issue #51](https://github.com/samasri/omr/issues/51))
 - [x] Make a list of all overriden functions in `CodeGenerator`
-- [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9
-    - [ ] Remove `self()` from all calls of such functions
-    - [ ] Add virtual to declarations of such functions
+- [x] Build OpenJ9 successfully using Docker
+- [ ] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9 ([issue #52](https://github.com/samasri/omr/issues/52))
 - [ ] Submit a PR to _github.com/eclipse/omr_
 
 # Logistics
