@@ -23,7 +23,7 @@
 - [x] Make a list of all overriden functions in `CodeGenerator`
 - [x] Build OpenJ9 successfully using Docker
 - [x] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9 ([issue #52](https://github.com/samasri/omr/issues/52))
-- [ ] Submit a PR to _github.com/eclipse/omr_
+- [x] Submit a PR to _github.com/eclipse/omr_
 
 # Logistics
 - [x] Add examples to the issue draft
