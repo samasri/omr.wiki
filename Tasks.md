@@ -24,6 +24,12 @@
 - [x] Build OpenJ9 successfully using Docker
 - [x] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9 ([issue #52](https://github.com/samasri/omr/issues/52))
 - [x] Submit a PR to _github.com/eclipse/omr_
+- [ ] Fix the typo in #define
+- [ ] Remove OMR_API macro from the PR
+- [ ] Make a table: Class | # of functions overridden | # of functions overridden in openj9
+- [ ] Pick the top 10 classes to virtualize (make sure they include: `CodeGenerator`, `Node`, `CodeGen`, `Symbol`, `Structure`)
+- [ ] Send table Xiaoli
+- [ ] Virtualize all functions in the picked classes
 
 # Logistics
 - [x] Add examples to the issue draft
