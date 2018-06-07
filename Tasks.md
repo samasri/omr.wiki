@@ -25,7 +25,7 @@
 - [x] Virtualize functions of `CodeGenerator` that are overridden in OpenJ9 ([issue #52](https://github.com/samasri/omr/issues/52))
 - [x] Submit a PR to _github.com/eclipse/omr_
 - [x] Fix [typo](https://github.com/eclipse/omr/pull/2639#pullrequestreview-126525068) in PR
-- [ ] Fix issue in [omr PR](https://github.com/eclipse/omr/pull/2639)
+- [ ] Fix [issue](https://github.com/samasri/omr/issues/53) in [omr PR](https://github.com/eclipse/omr/pull/2639)
 - [ ] Fix issue in [openJ9 PR](https://github.com/eclipse/openj9/pull/2087)
 - [ ] Remove OMR_API macro from the PR
 - [x] Make a table: Class Hierarchy | # of functions overridden | # of functions overridden in openj9
