@@ -39,5 +39,5 @@
 - [x] Post issue on _eclipse/omr_
 
 # SPLC Paper
-- [ ] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC)
+- [ ] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
 - [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
