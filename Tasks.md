@@ -28,7 +28,7 @@
 - [ ] Fix issue in [omr PR](https://github.com/eclipse/omr/pull/2639)
 - [ ] Fix issue in [openJ9 PR](https://github.com/eclipse/openj9/pull/2087)
 - [ ] Remove OMR_API macro from the PR
-- [ ] Make a table: Class | # of functions overridden | # of functions overridden in openj9
+- [x] Make a table: Class Hierarchy | # of functions overridden | # of functions overridden in openj9
 - [ ] Pick the top 10 classes to virtualize (make sure they include: `CodeGenerator`, `Node`, `CodeGen`, `Symbol`, `Structure`)
 - [ ] Send table Xiaoli
 - [ ] Virtualize all functions in the picked classes
