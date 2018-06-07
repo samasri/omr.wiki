@@ -30,7 +30,6 @@
 - [ ] Remove OMR_API macro from the PR
 - [x] Make a table: Class Hierarchy | # of functions overridden | # of functions overridden in openj9
 - [ ] Pick the top 10 classes to virtualize (make sure they include: `CodeGenerator`, `Node`, `CodeGen`, `Symbol`, `Structure`)
-- [ ] Send table Xiaoli
 - [ ] Virtualize all functions in the picked classes
 
 # Logistics
@@ -38,3 +37,7 @@
 - [x] Change Foreseen Issues to make it presentable in the issue draft
 - [x] Create agenda for new meeting (with visualization)
 - [x] Post issue on _eclipse/omr_
+
+# SPLC Paper
+- [ ] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC)
+- [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
