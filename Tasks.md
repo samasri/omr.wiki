@@ -46,7 +46,6 @@
 - [x] Ask [Jan Bosch](https://www.chalmers.se/en/Staff/Pages/jan-bosch.aspx) for invitation letter
 - [x] Fill [employment verification letter](https://www.ualberta.ca/faculty-and-staff/my-employment/employment-verification)
 - [x] Email employment verification letter form to payroll operations
-
 - [x] Photocopy Passport
 - [x] Photocopy Study Permit
 - [x] Photocopy provincial health card
