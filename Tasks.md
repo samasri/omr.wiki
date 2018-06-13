@@ -39,7 +39,11 @@
 - [x] Post issue on _eclipse/omr_
 
 # SPLC Paper
-- [ ] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
+- [x] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
+- [ ] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
+- [ ] Update impact section
+- [ ] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
+- [ ] Rewrite impact section
 - [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
 
 # Danish Visa
