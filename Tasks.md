@@ -41,3 +41,20 @@
 # SPLC Paper
 - [ ] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
 - [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
+
+# Danish Visa
+- [x] Ask [Jan Bosch](https://www.chalmers.se/en/Staff/Pages/jan-bosch.aspx) for invitation letter
+- [x] Fill [employment verification letter](https://www.ualberta.ca/faculty-and-staff/my-employment/employment-verification)
+- [x] Email employment verification letter form to payroll operations
+
+- [x] Photocopy Passport
+- [x] Photocopy Study Permit
+- [x] Photocopy provincial health card
+- [x] Buy Alliance Insurance
+- [ ] Print Alliance Confirmation of Coverage
+- [ ] Print Cover Letter
+- [ ] Ask bank for bank statement
+
+Waiting on:
+- [ ] Invitation letter for Jan
+- [ ] Employment verification form
