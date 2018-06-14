@@ -43,6 +43,8 @@
 - [ ] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
 - [ ] Update impact section
 - [ ] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
+- [ ] Document all (previous) sources in related work section
+- [ ] Categorize sources to put them in paragraphs
 - [ ] Rewrite impact section
 - [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
 
