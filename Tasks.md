@@ -54,10 +54,9 @@
 - [x] Photocopy Study Permit
 - [x] Photocopy provincial health card
 - [x] Buy Alliance Insurance
-- [ ] Print Alliance Confirmation of Coverage
-- [ ] Print Cover Letter
-- [ ] Ask bank for bank statement
-- [ ] Get picture
+- [x] Print Alliance Confirmation of Coverage
+- [x] Print Cover Letter
+- [x] Ask bank for bank statement
 
 Waiting on:
 - [ ] Invitation letter for Jan
