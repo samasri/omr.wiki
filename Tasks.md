@@ -29,7 +29,7 @@
 - [ ] Fix issue in [openJ9 PR](https://github.com/eclipse/openj9/pull/2087)
 - [x] Remove OMR_API macro from the PR
 - [x] Make a table: Class Hierarchy | # of functions overridden | # of functions overridden in openj9
-- [ ] Pick the top 10 classes to virtualize (make sure they include: `CodeGenerator`, `Node`, `CodeGen`, `Symbol`, `Structure`)
+- [x] Pick the top 20 classes to virtualize (first 20 classes of the [table](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Hierarchies%20Overridden%20Function%20Count%20(OMR%20%2B%20OpenJ9).md))
 - [ ] Virtualize all functions in the picked classes
 
 # Logistics
