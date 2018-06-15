@@ -40,8 +40,8 @@
 
 # SPLC Paper
 - [x] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
-- [ ] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
-- [ ] Update impact section
+- [x] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
+- [x] Update impact section
 - [ ] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
 - [ ] Document all (previous) sources in related work section
 - [ ] Categorize sources to put them in paragraphs
