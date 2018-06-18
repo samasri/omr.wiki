@@ -9,6 +9,7 @@
     - [x] Change makefile to use `clang++-5.0` instead of clang
 - [ ] Fix errors when running OMRStatistics on OpenJ9 ([error list](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/Errors%20Compiling%20OpenJ9%20with%20Clang/Error%20Summary.md))
 - [ ] Use `CallGraph` with new Clang ([issue #48](https://github.com/samasri/omr/issues/48))
+- [ ] Document issue about inconsistency in databases
 
 # To make an impact on the OMR project
 - [x] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
@@ -43,9 +44,14 @@
 - [x] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
 - [x] Update impact section
 - [ ] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
-- [ ] Document all (previous) sources in related work section
+- [x] Document all (previous) sources in related work section
 - [ ] Categorize sources to put them in paragraphs
 - [ ] Rewrite impact section
+- [ ] Fix data for impact section as suggested by Sarah (for record #2)
+- [ ] Address Sarah's comments about paper
+    - [ ] Check page limit for camera ready
+    - [ ] Change database (fig 6)
+    - [ ] Continue checking comments, start from impact section
 - [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
 
 # Danish Visa
