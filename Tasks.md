@@ -43,7 +43,7 @@
 - [x] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
 - [x] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
 - [x] Update impact section
-- [ ] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
+- [x] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
 - [x] Document all (previous) sources in related work section
 - [ ] Categorize sources to put them in paragraphs
 - [ ] Rewrite related works section
