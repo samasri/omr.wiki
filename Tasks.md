@@ -67,5 +67,5 @@
 - [x] Ask bank for bank statement
 
 Waiting on:
-- [ ] Invitation letter for Jan
+- [x] Invitation letter from Jan
 - [ ] Employment verification form
