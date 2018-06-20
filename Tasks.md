@@ -10,6 +10,7 @@
 - [ ] Fix errors when running OMRStatistics on OpenJ9 ([error list](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/Errors%20Compiling%20OpenJ9%20with%20Clang/Error%20Summary.md))
 - [ ] Use `CallGraph` with new Clang ([issue #48](https://github.com/samasri/omr/issues/48))
 - [ ] Fix inconsistency in database ([issue #54](https://github.com/samasri/omr/issues/54))
+- [ ] Update documentation
 
 # To make an impact on the OMR project
 - [x] Draft an issue description and send it to Xiaoli (about changing from static polymorphism to hybrid)
