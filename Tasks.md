@@ -47,7 +47,7 @@
 - [x] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
 - [x] Document all (previous) sources in related work section
 - [x] Categorize sources to put them in paragraphs
-- [ ] Rewrite related works section
+- [x] Rewrite related works section
 - [x] Fix data for impact section as suggested by Sarah (for record #2)
 - [x] Fix Figure 4 (black and white friendly)
 - [x] Address Sarah's comments about paper
