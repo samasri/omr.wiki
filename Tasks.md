@@ -53,4 +53,4 @@
 - [x] Address Sarah's comments about paper
     - [x] Check page limit for camera ready
     - [x] Change database (fig 6)
-- [ ] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
+- [x] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
