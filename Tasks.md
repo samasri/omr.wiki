@@ -34,7 +34,7 @@
 - [x] Pick the top 20 classes to virtualize (first 20 classes of the [table](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Hierarchies%20Overridden%20Function%20Count%20(OMR%20%2B%20OpenJ9).md))
 - [ ] Virtualize all functions in the picked classes
     - [x] Fix OMR PR issue
-    - [ ] Make sure OpenJ9 code compiles successfully locally
+    - [ ] Make sure OpenJ9 code compiles successfully locally ([samasri/openj9:3](https://github.com/samasri/openj9/issues/3))
     - [ ] Request changing configuration for OpenJ9 PR to build successfully
 
 # Logistics
