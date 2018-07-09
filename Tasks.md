@@ -33,6 +33,9 @@
 - [x] Make a table: Class Hierarchy | # of functions overridden | # of functions overridden in openj9
 - [x] Pick the top 20 classes to virtualize (first 20 classes of the [table](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Hierarchies%20Overridden%20Function%20Count%20(OMR%20%2B%20OpenJ9).md))
 - [ ] Virtualize all functions in the picked classes
+    - [x] Fix OMR PR issue
+    - [ ] Make sure OpenJ9 code compiles successfully locally
+    - [ ] Request changing configuration for OpenJ9 PR to build successfully
 
 # Logistics
 - [x] Add examples to the issue draft
