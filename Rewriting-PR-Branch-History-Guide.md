@@ -17,5 +17,6 @@ To elaborate, before rebasing commits would be as follows:
 After rebasing, commits would become connected as follows: 
 
 <img src="https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Rebase-After.png">
+
 * The commits will now be applied consecutively till one commit produces a conflict. Conflicts should be solved manually, the file should then be added using `git add`, and then `git rebase --continue` should be executed allowing git to continue the rebase.
 * `git push -f origin [Branch name where PR is originated from]` Lastly, we force git to push the new history of the branch, even if it conflicts with the older history, which changes the history of the PR.
