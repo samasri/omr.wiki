@@ -41,6 +41,15 @@
 - [x] Change Foreseen Issues to make it presentable in the issue draft
 - [x] Create agenda for new meeting (with visualization)
 - [x] Post issue on _eclipse/omr_
+- [ ] Apply to FGSR travel funding
+- [ ] Register for SPLC
+- [ ] Make travel plans for SPLC
+
+# Daily task list
+- [x] Add out files to Github
+- [x] Try debugging `java -version` when JDK8 crashes
+- [ ] Continue developing ManualVirtualizationHelper
+- [ ] Finish 5 Test Branches (with incremental virtualization)
 
 # SPLC Paper
 - [x] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
@@ -56,12 +65,3 @@
     - [x] Check page limit for camera ready
     - [x] Change database (fig 6)
 - [x] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
-
-# Daily task list
-- [x] Add out files to Github
-- [x] Try debugging `java -version` when JDK8 crashes
-- [ ] Continue developing ManualVirtualizationHelper
-- [ ] Finish 5 Test Branches (with incremental virtualization)
-- [ ] Apply to FGSR travel funding
-- [ ] Register for SPLC
-- [ ] Make travel plans for SPLC
