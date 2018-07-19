@@ -58,9 +58,10 @@
 - [x] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
 
 # Daily task list
-- [ ] Add out files to Github
+- [x] Add out files to Github
+- [x] Try debugging `java -version` when JDK8 crashes
 - [ ] Continue developing ManualVirtualizationHelper
-- [ ] Try debugging `java -version` when JDK8 crashes
+- [ ] Finish 5 Test Branches (with incremental virtualization)
 - [ ] Apply to FGSR travel funding
 - [ ] Register for SPLC
 - [ ] Make travel plans for SPLC
