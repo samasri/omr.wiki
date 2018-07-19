@@ -60,7 +60,7 @@
 # Daily task list
 - [ ] Add out files to Github
 - [ ] Continue developing ManualVirtualizationHelper
-- [ ] Try using `java -version` on slack
+- [ ] Try debugging `java -version` when JDK8 crashes
 - [ ] Apply to FGSR travel funding
 - [ ] Register for SPLC
 - [ ] Make travel plans for SPLC
