@@ -36,6 +36,16 @@
     - [ ] Fix [openJ9 PR](https://github.com/eclipse/openj9/pull/2087) issue ([samasri/openj9:3](https://github.com/samasri/openj9/issues/3))
     - [ ] Request changing configuration for OpenJ9 PR to build successfully
 
+# Daily task list
+- [x] Add out files to Github
+- [ ] Add yourself to omr slack
+- [ ] Read links on slack
+- [ ] Build JDK8 with debugging symbols
+- [ ] Try debugging `java -version` when JDK8 crashes (based on Rob's previous debugging on slack)
+- [ ] Continue developing ManualVirtualizationHelper
+- [ ] Add incremental changes
+- [ ] Finish 5 Test Branches (with incremental virtualization)
+
 # Logistics
 - [x] Add examples to the issue draft
 - [x] Change Foreseen Issues to make it presentable in the issue draft
@@ -44,12 +54,6 @@
 - [ ] Apply to FGSR travel funding
 - [ ] Register for SPLC
 - [ ] Make travel plans for SPLC
-
-# Daily task list
-- [x] Add out files to Github
-- [x] Try debugging `java -version` when JDK8 crashes
-- [ ] Continue developing ManualVirtualizationHelper
-- [ ] Finish 5 Test Branches (with incremental virtualization)
 
 # SPLC Paper
 - [x] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
