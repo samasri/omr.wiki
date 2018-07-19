@@ -56,3 +56,11 @@
     - [x] Check page limit for camera ready
     - [x] Change database (fig 6)
 - [x] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
+
+# Daily task list
+- [ ] Add out files to Github
+- [ ] Continue developing ManualVirtualizationHelper
+- [ ] Try using `java -version` on slack
+- [ ] Apply to FGSR travel funding
+- [ ] Register for SPLC
+- [ ] Make travel plans for SPLC
