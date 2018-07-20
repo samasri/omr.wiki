@@ -42,6 +42,7 @@
 - [ ] Read links on slack
 - [ ] Build JDK8 with debugging symbols
 - [ ] Try debugging `java -version` when JDK8 crashes (based on Rob's previous debugging on slack)
+- [ ] Fix [OpenJ9](https://github.com/eclipse/openj9/pull/2087) PR for it to be legit (remove `OMR_API`)
 - [ ] Continue developing ManualVirtualizationHelper
 - [ ] Add incremental changes
 - [ ] Finish 5 Test Branches (with incremental virtualization)
