@@ -37,37 +37,10 @@
     - [ ] Request changing configuration for OpenJ9 PR to build successfully
 
 # Daily task list
-- [x] Add out files to Github
 - [ ] Add yourself to omr slack
-- [ ] Read links on slack
-- [ ] Try running Java in JDK8
-- [ ] If it crashes, build JDK8 with debugging symbols
-- [ ] Try debugging `java -version` when JDK8 crashes (based on Rob's previous debugging on slack)
 - [ ] Fix [OpenJ9](https://github.com/eclipse/openj9/pull/2087) PR for it to be legit (remove `OMR_API`)
-- [ ] Continue developing ManualVirtualizationHelper
-- [ ] Add incremental changes
-- [ ] Finish 5 Test Branches (with incremental virtualization)
 
 # Logistics
-- [x] Add examples to the issue draft
-- [x] Change Foreseen Issues to make it presentable in the issue draft
-- [x] Create agenda for new meeting (with visualization)
-- [x] Post issue on _eclipse/omr_
 - [ ] Apply to FGSR travel funding
 - [ ] Register for SPLC
 - [ ] Make travel plans for SPLC
-
-# SPLC Paper
-- [x] Address [reviews](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki)
-- [x] Compute [data](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Impact-Section-Data)
-- [x] Update impact section
-- [x] Find sources for paper and document them [here](https://github.com/ualberta-smr/paper-almasri-SPLC/wiki/Related-Work-Plan)
-- [x] Document all (previous) sources in related work section
-- [x] Categorize sources to put them in paragraphs
-- [x] Rewrite related works section
-- [x] Fix data for impact section as suggested by Sarah (for record #2)
-- [x] Fix Figure 4 (black and white friendly)
-- [x] Address Sarah's comments about paper
-    - [x] Check page limit for camera ready
-    - [x] Change database (fig 6)
-- [x] Ensure that the paper follows the new 2017 [ACM Master article template](https://www.acm.org/publications/proceedings-template)
