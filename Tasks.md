@@ -37,10 +37,14 @@
     - [ ] Request changing configuration for OpenJ9 PR to build successfully
 
 # Daily task list
-- [ ] Add yourself to omr slack
+- [ ] Add yourself to omr slack [waiting for Xiaoli]
+- [ ] Read paper for reading group
 - [ ] Fix [OpenJ9](https://github.com/eclipse/openj9/pull/2087) PR for it to be legit (remove `OMR_API`)
 
 # Logistics
 - [ ] Apply to FGSR travel funding
+    - [x] Finish IDP
+    - [x] Send Sarah the PD completion form for signing
+    - [ ] Send the completion form to the graduate coordinator for signing
 - [ ] Register for SPLC
 - [ ] Make travel plans for SPLC
