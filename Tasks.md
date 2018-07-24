@@ -47,4 +47,4 @@
     - [x] Send Sarah the PD completion form for signing
     - [ ] Send the completion form to the graduate coordinator for signing
 - [ ] Register for SPLC
-- [ ] Make travel plans for SPLC
+- [x] Make travel plans for SPLC
