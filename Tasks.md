@@ -43,7 +43,7 @@
 
 # Logistics
 - [ ] Apply to FGSR travel funding
-    - [ ] Finish requirements
+    - [x] Finish requirements
         - [x] Finish IDP
         - [x] Send Sarah the PD completion form for signing
         - [x] Send the completion form to the graduate coordinator for signing
