@@ -48,5 +48,5 @@
         - [x] Send Sarah the PD completion form for signing
         - [x] Send the completion form to the graduate coordinator for signing
     - [x] Make travel plans for SPLC
-    - [ ] Register for SPLC
+    - [x] Register for SPLC
         - [x] Ask Debbie if I can pay with other credit card
