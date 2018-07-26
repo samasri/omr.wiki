@@ -38,15 +38,4 @@
 
 # Daily task list
 - [ ] Add yourself to omr slack [waiting for Xiaoli]
-- [ ] Read paper for reading group
 - [ ] Fix [OpenJ9](https://github.com/eclipse/openj9/pull/2087) PR for it to be legit (remove `OMR_API`)
-
-# Logistics
-- [ ] Apply to FGSR travel funding
-    - [x] Finish requirements
-        - [x] Finish IDP
-        - [x] Send Sarah the PD completion form for signing
-        - [x] Send the completion form to the graduate coordinator for signing
-    - [x] Make travel plans for SPLC
-    - [x] Register for SPLC
-        - [x] Ask Debbie if I can pay with other credit card
