@@ -39,4 +39,3 @@
 # Daily task list
 - [ ] Add yourself to omr slack [waiting for Xiaoli]
 - [ ] Fix [OpenJ9](https://github.com/eclipse/openj9/pull/2087) PR for it to be legit (remove `OMR_API`)
-- [ ] Create Thesis repo
