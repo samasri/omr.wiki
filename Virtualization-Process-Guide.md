@@ -3,3 +3,12 @@
 2. Add `virtual` to the first declaration of the function
 3. Remove any `self()` calls
 4. Rebuild project to make sure its compiling correctly
+
+# Using Manual Virtualization Helper (MVH)
+1. Go to header classes and inline comment `OMR_EXTENSIBLE`
+2. Run MVH
+    1. Set omr and openj9 source paths in the MVH makefile
+    2. Run query in database and set the path for the output file in the MVH makefile
+    3. Run MVH using `make`
+3. Check _ignored_ output file, and add `virtual` to the function signatures found there
+4. Rebuild project to make sure its compiling correctly
