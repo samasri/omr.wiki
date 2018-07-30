@@ -38,3 +38,4 @@
 
 # Daily task list
 - [ ] Add yourself to omr slack [waiting for Xiaoli]
+- [ ] Book accommodation for conference
