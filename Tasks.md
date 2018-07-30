@@ -40,3 +40,4 @@
 - [ ] Add yourself to omr slack [waiting for Xiaoli]
 - [ ] Book accommodation for conference
 - [ ] Fix OMR PR (signing issue)
+- [ ] Add `self()` back to `comp()` and fix bug in MVH
