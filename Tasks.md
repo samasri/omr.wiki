@@ -39,4 +39,3 @@
 # Daily task list
 - [ ] Add yourself to omr slack [waiting for Xiaoli]
 - [ ] Check Sarah's CAS project ideas
-- [ ] Sign IBM agreement
