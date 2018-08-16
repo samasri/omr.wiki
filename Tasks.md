@@ -39,3 +39,4 @@
 # Daily task list
 - [ ] Add yourself to omr slack [waiting for Xiaoli]
 - [ ] Check Sarah's CAS project ideas
+- [ ] Apply for CASCON 2018 poster (Deadline: August 26th)
