@@ -35,7 +35,3 @@
     - [x] Fix OMR PR issue
     - [ ] Fix [openJ9 PR](https://github.com/eclipse/openj9/pull/2087) issue ([samasri/openj9:3](https://github.com/samasri/openj9/issues/3))
     - [ ] Request changing configuration for OpenJ9 PR to build successfully
-
-# Daily task list
-- [ ] Add yourself to omr slack [waiting for Xiaoli]
-- [ ] Apply for CASCON 2018 poster (Deadline: August 26th)
