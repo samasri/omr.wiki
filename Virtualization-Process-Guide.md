@@ -15,24 +15,28 @@
 
 # Files where `OMR_EXTENSIBLE` should be commented
 ## In OMR project
-* compiler/codegen/<ClassName>.hpp
-* compiler/codegen/OMR<ClassName>.hpp
-* compiler/x/codegen/OMR<ClassName>.hpp
-* compiler/x/amd64/codegen/OMR<ClassName>.hpp
-* compiler/x/i386/codegen/OMR<ClassName>.hpp
-* compiler/p/codegen/OMR<ClassName>.hpp
-* compiler/z/codegen/OMR<ClassName>.hpp
-* fvtest/compilertest/codegen/<ClassName>.hpp
-* fvtest/compilertest/codegen/Test<ClassName>.hpp
-* fvtest/compilertest/x/codegen/Test<ClassName>.hpp
-* fvtest/compilertest/z/codegen/Test<ClassName>.hpp
-* fvtest/compilertest/p/codegen/Test<ClassName>.hpp
+```
+compiler/codegen/<ClassName>.hpp
+compiler/codegen/OMR<ClassName>.hpp
+compiler/x/codegen/OMR<ClassName>.hpp
+compiler/x/amd64/codegen/OMR<ClassName>.hpp
+compiler/x/i386/codegen/OMR<ClassName>.hpp
+compiler/p/codegen/OMR<ClassName>.hpp
+compiler/z/codegen/OMR<ClassName>.hpp
+fvtest/compilertest/codegen/<ClassName>.hpp
+fvtest/compilertest/codegen/Test<ClassName>.hpp
+fvtest/compilertest/x/codegen/Test<ClassName>.hpp
+fvtest/compilertest/z/codegen/Test<ClassName>.hpp
+fvtest/compilertest/p/codegen/Test<ClassName>.hpp
+```
 
 ## In OpenJ9 project
-* runtime/compiler/codegen/<ClassName>.hpp
-* runtime/compiler/codegen/J9<ClassName>.hpp
-* runtime/compiler/x/codegen/J9<ClassName>.hpp
-* runtime/compiler/x/amd64/codegen/J9<ClassName>.hpp
-* runtime/compiler/x/i386/codegen/J9<ClassName>.hpp
-* runtime/compiler/p/codegen/J9<ClassName>.hpp
-* runtime/compiler/z/codegen/J9<ClassName>.hpp
+```
+runtime/compiler/codegen/<ClassName>.hpp
+runtime/compiler/codegen/J9<ClassName>.hpp
+runtime/compiler/x/codegen/J9<ClassName>.hpp
+runtime/compiler/x/amd64/codegen/J9<ClassName>.hpp
+runtime/compiler/x/i386/codegen/J9<ClassName>.hpp
+runtime/compiler/p/codegen/J9<ClassName>.hpp
+runtime/compiler/z/codegen/J9<ClassName>.hpp
+```
