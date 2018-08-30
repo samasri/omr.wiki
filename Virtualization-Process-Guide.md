@@ -12,3 +12,14 @@
     3. Run MVH using `make`
 3. Check _ignored_ output file, and add `virtual` to the function signatures found there
 4. Rebuild project to make sure its compiling correctly
+
+# Files in OMR project where `OMR_EXTENSIBLE` should be commented
+* compiler/codegen/CodeGenerator.hpp
+* compiler/codegen/OMRCodeGenerator.hpp
+* compiler/x/codegen/OMRCodeGenerator.hpp
+* compiler/x/amd64/codegen/OMRCodeGenerator.hpp
+* compiler/x/i386/codegen/OMRCodeGenerator.hpp
+* compiler/p/codegen/OMRCodeGenerator.hpp
+* compiler/z/codegen/OMRCodeGenerator.hpp
+* fvtest/compilertest/codegen/CodeGenerator.hpp
+* fvtest/compilertest/codegen/TestCodeGenerator.hpp
