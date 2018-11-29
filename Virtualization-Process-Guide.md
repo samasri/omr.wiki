@@ -1,7 +1,10 @@
 # General Process
 1. Go to header classes and inline comment `OMR_EXTENSIBLE`
 2. Add `virtual` to the first declaration of the function
-3. Remove any `self()` calls
+3. Remove any `self()` calls in the source code for that hierarchy:
+    * First, we find the source files that are needed. By OMR's conventions, we can do that by running `find . -name *[hierarchy_name]*` (replace `[hierarchy_name]` with the hierarchy name, keep the stars).
+    * This can happen by running: `sed -i 's/self()->//g'` on all source files found in the previous command (some of these files might need to be manually filtered out).
+    * Make sure there are no cases like `TR::Compilation *comp = comp();` (since this is not allowed in C++) but running `grep -rE "([a-z]+) = \1\(\);"`
 4. Rebuild project to make sure its compiling correctly
 
 # Using Manual Virtualization Helper (MVH)
