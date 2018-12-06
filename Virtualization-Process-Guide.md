@@ -3,7 +3,7 @@
 2. Add `virtual` to the first declaration of the function
 3. Remove any `self()` calls in the source code for that hierarchy:
     * First, we find the source files that are needed. By OMR's conventions, we can do that by running `find . -name *[hierarchy_name]*` (replace `[hierarchy_name]` with the hierarchy name, keep the stars).
-    * This can happen by running: `sed -i 's/self()->//g'` on all source files found in the previous command (some of these files might need to be manually filtered out).
+    * This can happen by running: `sed -i 's/self()->//g'` on all source files found in the previous command (some `self()` occurrences should still be manually filtered out).
     * Manual checks are necessary to make sure that the build works.
 4. Rebuild project to make sure its compiling correctly
 
