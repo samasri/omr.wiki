@@ -5,8 +5,9 @@ It was agreed upon during the [OMR Compiler Architecture Meeting](https://github
 
 The virtualization process I've used is documented in [a wiki page](https://github.com/samasri/omr/wiki/Virtualization-Process-Guide). I've also created [this table](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Hierarchies%20Overridden%20Function%20Count%20(OMR%20%2B%20OpenJ9).md) which shows each class hierarchy and the number of overridden functions inside it. After inspecting some of the class hierarchies for virtualization, I've realized that the numbers in this table are not accurate with the updated OMR source code, but it can be referred to as a rough estimate of what hierarchies have higher number of overridden functions than others.
 
-Based on that table, I've virtualized the overridden functions of 4 class hierarchies. The future work in this project is:
-* Fix issues in the `Symbol` class hierarchy's latest build (after removing `self()` from all member function calls)
+Based on that table, I've virtualized the overridden functions of 4 class hierarchies. I also removed all the `self()` keywords from member function calls in those class hierarchies in the OMR project. The future work in this project is:
+* Remove all `self()` occurrences in the virtualized class hierarchies in OMR. I only removed the `self()` calls in member function calls which appear in the form of `self()->`. However, `self()` can appear in function call parameters like `boo(self())`. I did not handle those cases.
+* Remove all `self()` occurrences in the virtualized class hierarchies in OpenJ9.
 * Continue virtualizing the overridden functions in the rest of the 20 class hierarchies.
 
 # Current State
@@ -17,26 +18,26 @@ Detailed information about each class hierarchy can be found in [_doc/virtualiza
 * 3 functions were declared as pure virtual since they had no implementation in the base class.
 * `CodeGenerator` constructor was staged into a two-phased initialization. More information about the background for this change can be found in [this issue](https://github.com/eclipse/omr/issues/3235).
 * 2 local variables in member functions were renamed (`comp` and `machine` were renamed to `compilation` and `thisMachine` respectively) a function (`OMR::CodeGenerator::insertInstructionPrefetches()`) was declared to solve consequences of removing `self()` from member function calls
-* [PR link](https://github.com/eclipse/omr/pull/2639)
+* [OMR PR](https://github.com/eclipse/omr/pull/2639) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/2087)
 
 ## MemoryReference
 * 10 functions were virtualized
 * 2 functions were ignored for being static
-* [PR link](https://github.com/eclipse/omr/pull/3162)
+* [OMR PR](https://github.com/eclipse/omr/pull/3162) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/3606)
 
 ## Symbol
 * 6 functions were virtualized
 * 3 functions were ignored for being static
 * 1 problematic function, solved by changing the name of `OMR::AutomaticSymbol::getKind()` in this [PR](https://github.com/eclipse/omr/pull/3241)
 * Removing `self()` from virtual member function calls builds and passes all the tests. However, removing `self()` from all function calls (even non-overridden ones) is still not compiling successfully (error can be found in the corresponding PR). This is not resolved yet.
-* [PR link](https://github.com/eclipse/omr/pull/3215)
+* [OMR PR](https://github.com/eclipse/omr/pull/3215) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/3741)
 
 ## Compilation
 * 20 functions were virtualized
 * 2 functions were ignored for being static
-* [PR link](https://github.com/eclipse/omr/pull/3226)
+* [OMR PR](https://github.com/eclipse/omr/pull/3226) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/3796)
 
 ## ELFRelocationResolver
 * 1 function was virtualized
 * Since this class hierarchy is simple and has only 1 overridden function, it was the first class hierarchy whose overridden functions were virtualize; it was used as an example to experiment with virtualizing functions and establish a systematic process
-* [PR link](https://github.com/eclipse/omr/pull/2584)
+* [OMR PR](https://github.com/eclipse/omr/pull/2584)
