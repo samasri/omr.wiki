@@ -5,7 +5,7 @@ It was agreed upon during the [OMR Compiler Architecture Meeting](https://github
 
 The virtualization process I've used is documented in [a wiki page](https://github.com/samasri/omr/wiki/Virtualization-Process-Guide). I've also created [this table](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Hierarchies%20Overridden%20Function%20Count%20(OMR%20%2B%20OpenJ9).md) which shows each class hierarchy and the number of overridden functions inside it. After inspecting some of the class hierarchies for virtualization, I've realized that the numbers in this table are not accurate with the updated OMR source code, but it can be referred to as a rough estimate of what hierarchies have higher number of overridden functions than others.
 
-Based on that table, I've virtualized the overridden functions of 4 class hierarchies. I also removed the `self()` keywords from member function calls in those class hierarchies in the OMR project. The future work in this project is:
+Based on that table, I've virtualized the overridden functions of 4 class hierarchies. I also removed the `self()` keyword from member function calls in those class hierarchies in the OMR project. The future work for this project is:
 * Remove the rest of the `self()` occurrences in the virtualized class hierarchies in OMR. I only removed the `self()` in member function calls which appear in the form of `self()->`. However, `self()` can appear in function call parameters like `boo(self())`. I did not handle those cases.
 * Remove all `self()` occurrences in the virtualized class hierarchies in OpenJ9.
 * Continue virtualizing the overridden functions in the rest of the 20 class hierarchies.
