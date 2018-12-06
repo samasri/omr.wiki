@@ -18,24 +18,24 @@ Detailed information about each class hierarchy can be found in [_doc/virtualiza
 * 3 functions were declared as pure virtual since they had no implementation in the base class.
 * `CodeGenerator` constructor was staged into a two-phased initialization. More information about the background for this change can be found in [this issue](https://github.com/eclipse/omr/issues/3235).
 * 2 local variables in member functions were renamed (`comp` and `machine` were renamed to `compilation` and `thisMachine` respectively) a function (`OMR::CodeGenerator::insertInstructionPrefetches()`) was declared to solve consequences of removing `self()` from member function calls
-* [OMR PR](https://github.com/eclipse/omr/pull/2639) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/2087)
+* [OMR PR](https://github.com/eclipse/omr/pull/2639)|[OpenJ9 PR](https://github.com/eclipse/openj9/pull/2087)
 
 ## MemoryReference
 * 10 functions were virtualized
 * 2 functions were ignored for being static
-* [OMR PR](https://github.com/eclipse/omr/pull/3162) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/3606)
+* [OMR PR](https://github.com/eclipse/omr/pull/3162)|[OpenJ9 PR](https://github.com/eclipse/openj9/pull/3606)
 
 ## Symbol
 * 6 functions were virtualized
 * 3 functions were ignored for being static
 * 1 problematic function, solved by changing the name of `OMR::AutomaticSymbol::getKind()` in this [PR](https://github.com/eclipse/omr/pull/3241)
 * Removing `self()` from virtual member function calls builds and passes all the tests. However, removing `self()` from all function calls (even non-overridden ones) is still not compiling successfully (error can be found in the corresponding PR). This is not resolved yet.
-* [OMR PR](https://github.com/eclipse/omr/pull/3215) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/3741)
+* [OMR PR](https://github.com/eclipse/omr/pull/3215)|[OpenJ9 PR](https://github.com/eclipse/openj9/pull/3741)
 
 ## Compilation
 * 20 functions were virtualized
 * 2 functions were ignored for being static
-* [OMR PR](https://github.com/eclipse/omr/pull/3226) [OpenJ9 PR](https://github.com/eclipse/openj9/pull/3796)
+* [OMR PR](https://github.com/eclipse/omr/pull/3226)|[OpenJ9 PR](https://github.com/eclipse/openj9/pull/3796)
 
 ## ELFRelocationResolver
 * 1 function was virtualized
