@@ -1,0 +1,42 @@
+This document marks the state of Eclipse OMR after my contributions to implementing OMR's variability using dynamic polymorphism instead of static polymorphism.
+
+# Project's Expected Future
+It was agreed upon during the [OMR Compiler Architecture Meeting](https://github.com/eclipse/omr/issues/2571) that after virtualizing all overridden functions in the 20 class hierarchies with the highest number of overridden functions, benchmarks will be performed on OMR. Accordingly, a decision will be made whether to accept the change in the project's variability implementation or not. 
+
+The virtualization process I've used is documented in [a wiki page](https://github.com/samasri/omr/wiki/Virtualization-Process-Guide). I've also created [this table](https://github.com/samasri/omr/blob/master/tools/compiler/OMRStatistics/doc/resources/Hierarchies%20Overridden%20Function%20Count%20(OMR%20%2B%20OpenJ9).md) which shows each class hierarchy and the number of overridden functions inside it. After inspecting some of the class hierarchies for virtualization, I've realized that the numbers in this table are not accurate with the updated OMR source code, but it can be referred to as a rough estimate of what hierarchies have higher number of overridden functions than others.
+
+Based on that table, I've virtualized the overridden functions of 4 class hierarchies. The future work in this project is:
+* Fix issues in the `Symbol` class hierarchy's latest build (after removing `self()` from all member function calls)
+* Continue virtualizing the overridden functions in the rest of the 20 class hierarchies.
+
+# Current State
+Detailed information about each class hierarchy can be found in [_doc/virtualization_](https://github.com/samasri/omr/tree/master/tools/compiler/OMRStatistics/doc/virtualization). A summary of each class hierarchy's state is found below.
+
+## CodeGenerator
+* 199 functions were virtualized
+* 3 functions were declared as pure virtual since they had no implementation in the base class.
+* `CodeGenerator` constructor was staged into a two-phased initialization. More information about the background for this change can be found in [this issue](https://github.com/eclipse/omr/issues/3235).
+* 2 local variables in member functions were renamed (`comp` and `machine` were renamed to `compilation` and `thisMachine` respectively) a function (`OMR::CodeGenerator::insertInstructionPrefetches()`) was declared to solve consequences of removing `self()` from member function calls
+* [PR link](https://github.com/eclipse/omr/pull/2639)
+
+## MemoryReference
+* 10 functions were virtualized
+* 2 functions were ignored for being static
+* [PR link](https://github.com/eclipse/omr/pull/3162)
+
+## Symbol
+* 6 functions were virtualized
+* 3 functions were ignored for being static
+* 1 problematic function, solved by changing the name of `OMR::AutomaticSymbol::getKind()` in this [PR](https://github.com/eclipse/omr/pull/3241)
+* Removing `self()` from virtual member function calls builds and passes all the tests. However, removing `self()` from all function calls (even non-overridden ones) is still not compiling successfully (error can be found in the corresponding PR). This is not resolved yet.
+* [PR link](https://github.com/eclipse/omr/pull/3215)
+
+## Compilation
+* 20 functions were virtualized
+* 2 functions were ignored for being static
+* [PR link](https://github.com/eclipse/omr/pull/3226)
+
+## ElfRelocationResolver
+* 1 function was virtualized
+* Since this class hierarchy is simple and has only 1 overridden function, it was the first class hierarchy whose overridden functions were virtualize; it was used as an example to experiment with virtualizing functions and establish a systematic process
+* [PR link](https://github.com/eclipse/omr/pull/2584)
