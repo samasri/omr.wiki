@@ -36,7 +36,7 @@ Detailed information about each class hierarchy can be found in [_doc/virtualiza
 * 2 functions were ignored for being static
 * [PR link](https://github.com/eclipse/omr/pull/3226)
 
-## ElfRelocationResolver
+## ELFRelocationResolver
 * 1 function was virtualized
 * Since this class hierarchy is simple and has only 1 overridden function, it was the first class hierarchy whose overridden functions were virtualize; it was used as an example to experiment with virtualizing functions and establish a systematic process
 * [PR link](https://github.com/eclipse/omr/pull/2584)
